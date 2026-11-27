@@ -1,6 +1,6 @@
 # 360 Galaxy
 
-![screenshot](screenshots/effect.png)
+![screenshot](https://raw.githubusercontent.com/dudedagger42/solidcraft-galaxy/v3.0.1/screenshots/effect.png)
 
 A wrap-around galaxy picture behind your model in SolidCraft. It is a 360-degree
 panorama of stars that turns with the camera: orbit and the sky turns with you, while
@@ -9,7 +9,7 @@ zoom and pan leave it where it is. Version 3.0.0 is the SolidCraft plugin port o
 
 ## Install
 
-1. Download `galaxy-3.0.0.zip`.
+1. Download `galaxy-3.0.1.zip`.
 2. In SolidCraft, open Preferences > Plugins > Install plugin... and pick the `.zip`.
 3. Turn it on with the check box on its card, "Background effect: 360 galaxy".
 
