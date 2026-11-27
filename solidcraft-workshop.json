@@ -3,10 +3,11 @@
   "id": "galaxy",
   "name": "360 Galaxy",
   "kind": "plugin",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "licence": "MIT",
   "min_app_version": "0.49.1",
   "summary": "A wrap-around 360-degree galaxy panorama behind the model that turns with the camera.",
+  "description": "WORKSHOP.md",
   "category": "other",
   "tags": [
     "background",
@@ -18,7 +19,7 @@
   "permissions": [],
   "files": [
     {
-      "asset": "galaxy-3.0.1.zip",
+      "asset": "galaxy-3.0.2.zip",
       "role": "package"
     },
     {

@@ -9,7 +9,7 @@ zoom and pan leave it where it is. Version 3.0.0 is the SolidCraft plugin port o
 
 ## Install
 
-1. Download `galaxy-3.0.1.zip`.
+1. Download `galaxy-3.0.2.zip`.
 2. In SolidCraft, open Preferences > Plugins > Install plugin... and pick the `.zip`.
 3. Turn it on with the check box on its card, "Background effect: 360 galaxy".
 
